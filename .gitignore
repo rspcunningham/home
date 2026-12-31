@@ -1,0 +1,19 @@
+# Pairing records and local bridge data
+*.local.json
+*credentials*.json
+.hue/
+outputs/
+bedroom-before-blue.json
+switch-schema.json
+.env
+.env.*
+*.pem
+*.key
+
+# Python and macOS
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+.pytest_cache/
+.DS_Store
